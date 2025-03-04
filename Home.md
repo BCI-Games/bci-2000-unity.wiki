@@ -9,7 +9,7 @@ Getting Started
 - Run the sample scene
   - use [space] to toggle the value of the *"test"* state
   - observe the state value changing in BCI2000
-  - *(stopping and starting the scene will throw errors as resetting the BCI2000 operator with active watches will cause issues)*
+  - *(stopping and starting the scene will throw errors unless watches are cleared)*
 - Open and read the `BasicStateWriter` script
 - Look through the startup configuration parameters of the [Configurable Remote Proxy][configurable proxy wiki page]
 
